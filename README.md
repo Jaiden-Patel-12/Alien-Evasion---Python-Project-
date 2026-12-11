@@ -4,32 +4,34 @@ Alien Evasion is a 2D retro-style arcade game developed using Python and Pygame 
 
 ## Features
 - Player-controlled spaceship
-- Random obstacle generation
+- Randomised obstacle generation
 - Collision detection
 - Score tracking
 - Multiple difficulty levels
 - Game over and restart functionality
-- Interactive sounds
+- Interactive sounds effects
 
 ## Technologies Used
 - Python Programming
 - Pygame Module
 - Random Module
-- Visual Studio Development Enviroment
+- Visual Studio Development Environment
 
 ## Skills Demonstrated
 - Object-oriented programming
 - Debugging and testing
 - Event handling
 - Collision detection
-- Game logic
+- Game logic and difficult balancing
 - Problem solving
+- Iterative Testing and Debugging
+- Logical thinking and Problem Solving
 
 ## About the Project
 
-Alien Evasion is a retro-style arcade game developed from scratch using Python, consisting of 396 lines of code. Throughout development, I encountered and overcame several technical challenges, including refining collision detection, implementing multiple difficulty levels and varying obstacle generation rates to improve replayability.
+This project was developed from scratch and consists of 396 lines of Python code. During development, I overcame several technical challenges, including implementing custom collision boundaries to improve detection accuracy, introducing multiple difficulty levels and varying obstacle spawn rates to improve replayability.
 
-Through iterative testing and debugging, I refined gameplay mechanics to create a more balanced and engaging player experience. This project strengthened my understanding of programming logic, algorithmic thinking, problem-solving and software testing.
+Through iterative testing and debugging, I refined these features to create a more balanced and engaging gameplay experience. This project strengthened my understanding of programming logic, algorithm design, problem-solving and software testing.
 
 ## Gameplay Video
 Watch on YouTube: https://youtube.com/shorts/xwsxQg1qc9k?feature=share
