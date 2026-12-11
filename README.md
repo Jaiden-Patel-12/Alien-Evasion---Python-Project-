@@ -1,6 +1,6 @@
 # Alien-Evasion---Python Arcade Game Project-
 
-Alien Evasion is a 2D arcade-style game developed in Python using modules such as Pygame as part of my BTEC Extended Diploma in Information Technology.
+Alien Evasion is a 2D retro-style arcade game developed using Python and Pygame as part of my BTEC Extended Diploma in Information Technology. Players control a spaceship, avoiding randomly generated obstacles while attempting to achieve the highest possible score.
 
 ## Features
 - Player-controlled spaceship
