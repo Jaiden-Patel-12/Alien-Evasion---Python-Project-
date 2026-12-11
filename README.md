@@ -15,7 +15,7 @@ Alien Evasion is a 2D arcade-style game developed in Python using modules such a
 - Python Programming
 - Pygame Module
 - Random Module
-- Visual Studio Developmen Enviroment
+- Visual Studio Development Enviroment
 
 ## Skills Demonstrated
 - Object-oriented programming
